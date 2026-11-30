@@ -1,34 +1,8 @@
 {
   "status": "in_progress",
-  "cycleStartedAt": "2026-11-30T22:43:04.646Z",
+  "cycleStartedAt": "2026-11-30T22:43:21.743Z",
   "totalClassesInCycle": 2373,
   "remainingClasses": [
-    {
-      "Branch": "Scots English Vinhomes Smart City",
-      "Class": "VSC_26_OFF_CKPHON_CKPHONICS1_100",
-      "brch_id": 349,
-      "bsem_id": 41,
-      "cors_id": 1343,
-      "syl_id": 204,
-      "cls_id": 211,
-      "Program_LMS": "CK Phonics",
-      "Syllabus_LMS": "CK Phonics 1",
-      "Program_From_Plan": "CK Phonics",
-      "Syllabus_From_Plan": "CK Phonics 1"
-    },
-    {
-      "Branch": "Scots English Vinhomes Smart City",
-      "Class": "VSC_26_OFF_CKPHON_CKPHONICS1_106",
-      "brch_id": 349,
-      "bsem_id": 41,
-      "cors_id": 1343,
-      "syl_id": 204,
-      "cls_id": 253,
-      "Program_LMS": "CK Phonics",
-      "Syllabus_LMS": "CK Phonics 1",
-      "Program_From_Plan": "CK Phonics",
-      "Syllabus_From_Plan": "CK Phonics 1"
-    },
     {
       "Branch": "Scots English Vinhomes Smart City",
       "Class": "VSC_26_OFF_CKPHON_CKPHONICS1_113",
