@@ -1,47 +1,8 @@
 {
   "status": "in_progress",
-  "cycleStartedAt": "2026-12-02T23:48:41.389Z",
+  "cycleStartedAt": "2026-12-02T23:49:25.393Z",
   "totalClassesInCycle": 2417,
   "remainingClasses": [
-    {
-      "Branch": "Scots English Từ Sơn",
-      "Class": "TS_CK ENGLISH 3_14.11.2026_222 ",
-      "brch_id": 383,
-      "bsem_id": 74,
-      "cors_id": 1345,
-      "syl_id": 3201,
-      "cls_id": 2925,
-      "Program_LMS": "CK English",
-      "Syllabus_LMS": "CK English 3 (New)",
-      "Program_From_Plan": "CK English",
-      "Syllabus_From_Plan": "CK English 3 (New)"
-    },
-    {
-      "Branch": "Scots English Từ Sơn",
-      "Class": "TS_CK ENGLISH 3_15.11.2026_125",
-      "brch_id": 383,
-      "bsem_id": 74,
-      "cors_id": 1345,
-      "syl_id": 3201,
-      "cls_id": 2882,
-      "Program_LMS": "CK English",
-      "Syllabus_LMS": "CK English 3 (New)",
-      "Program_From_Plan": "CK English",
-      "Syllabus_From_Plan": "CK English 3 (New)"
-    },
-    {
-      "Branch": "Scots English Từ Sơn",
-      "Class": "TS_CK ENGLISH 3_28.11.2026_250",
-      "brch_id": 383,
-      "bsem_id": 74,
-      "cors_id": 1345,
-      "syl_id": 3201,
-      "cls_id": 3146,
-      "Program_LMS": "CK English",
-      "Syllabus_LMS": "CK English 3 (New)",
-      "Program_From_Plan": "CK English",
-      "Syllabus_From_Plan": "CK English 3 (New)"
-    },
     {
       "Branch": "Scots English Từ Sơn",
       "Class": "TS_CK ENGLISH 3_02.12.2026_234",
