@@ -113,22 +113,6 @@ jobs:
             echo "Chưa có data/scrape_state.json -> bỏ qua."
           fi
 
-      - name: Gửi email thông báo chạy THẤT BẠI
-        if: failure()
-        uses: dawidd6/action-send-mail@v3
-        with:
-          server_address: smtp.gmail.com
-          server_port: 465
-          username: ${{ secrets.MAIL_USERNAME }}
-          password: ${{ secrets.MAIL_PASSWORD }}
-          from: i-Learning Dashboard Bot
-          to: ${{ secrets.MAIL_TO }}
-          subject: "❌ i-Learning Dashboard chạy THẤT BẠI"
-          body: |
-            Workflow "Scrape & Build i-Learning Dashboard" vừa chạy bị lỗi, cần kiểm tra.
-
-            Xem log chi tiết tại: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-
       - name: Upload state (checkpoint) nếu job bị lỗi giữa chừng (để debug)
         if: failure()
         uses: actions/upload-artifact@v4
@@ -146,20 +130,3 @@ jobs:
           name: ilearning-login-debug
           path: debug/
           if-no-files-found: ignore
-
-      - name: Gửi email thông báo chạy thành công
-        if: success()
-        uses: dawidd6/action-send-mail@v3
-        with:
-          server_address: smtp.gmail.com
-          server_port: 465
-          username: ${{ secrets.MAIL_USERNAME }}
-          password: ${{ secrets.MAIL_PASSWORD }}
-          from: i-Learning Dashboard Bot
-          to: ${{ secrets.MAIL_TO }}
-          subject: "✅ i-Learning Dashboard đã cập nhật thành công"
-          body: |
-            Workflow "Scrape & Build i-Learning Dashboard" vừa chạy xong thành công.
-
-            Xem dashboard tại: https://scotsenglish.github.io/thong-ke-diem-i-Learning/
-            Chi tiết log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
