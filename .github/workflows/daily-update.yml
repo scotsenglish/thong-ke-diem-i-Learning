@@ -56,10 +56,18 @@ jobs:
           LMS_LOGIN_PASSWORD: ${{ secrets.LMS_LOGIN_PASSWORD }}
         run: node scripts/scrape.js
 
+      # Vòng quét dài hơn 1 job nên dữ liệu giữa chừng còn thiếu lớp: chỉ build
+      # và backup khi vòng đã xong, trong lúc chờ trang giữ bản đầy đủ trước đó.
+      - name: Đọc trạng thái vòng quét
+        id: cycle
+        run: echo "status=$(python3 -c "import json; print(json.load(open('data/scrape_state.json')).get('status',''))")" >> "$GITHUB_OUTPUT"
+
       - name: Build dashboard (build.py)
+        if: steps.cycle.outputs.status == 'done'
         run: python3 scripts/build.py
 
       - name: Backup .xlsx lên Google Drive (không làm hỏng workflow nếu lỗi)
+        if: steps.cycle.outputs.status == 'done'
         env:
           ILEARNING_APPS_SCRIPT_URL: ${{ secrets.ILEARNING_APPS_SCRIPT_URL }}
           ILEARNING_APPS_SCRIPT_TOKEN: ${{ secrets.ILEARNING_APPS_SCRIPT_TOKEN }}
