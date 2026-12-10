@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-10T16:47:30.762Z",
+  "run_at": "2026-12-10T16:47:36.247Z",
   "classes_total": 2528,
   "cache_errors": [],
   "students_total": 26652,
@@ -20,6 +20,5 @@
       "Error": "HTTP 522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
     }
   ],
-  "checkpoint": true,
-  "progress": "2157/2528"
+  "checkpoint": true
 }
