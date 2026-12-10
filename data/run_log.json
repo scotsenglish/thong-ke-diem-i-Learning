@@ -1,9 +1,25 @@
 {
-  "run_at": "2026-12-10T16:22:49.630Z",
+  "run_at": "2026-12-10T16:31:55.899Z",
   "classes_total": 2528,
   "cache_errors": [],
-  "students_total": 24666,
-  "score_errors": [],
+  "students_total": 25335,
+  "score_errors": [
+    {
+      "Branch": "Scots English Từ Sơn",
+      "Class": "TS_CKENGLISH 2_16.05.2026_222",
+      "Error": "HTTP 520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    },
+    {
+      "Branch": "Scots English Từ Sơn",
+      "Class": "TS_CKENGLISH 2_23.05.2026_125",
+      "Error": "HTTP 520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    },
+    {
+      "Branch": "Scots English Từ Sơn",
+      "Class": "TS_CKENGLISH 2_25.07.2026_106",
+      "Error": "HTTP 522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    }
+  ],
   "checkpoint": true,
-  "progress": "2000/2528"
+  "progress": "2050/2528"
 }
