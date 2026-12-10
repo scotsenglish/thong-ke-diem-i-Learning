@@ -1,24 +1,9 @@
 {
-  "run_at": "2026-12-10T16:47:36.247Z",
+  "run_at": "2026-12-10T16:55:38.406Z",
   "classes_total": 2528,
   "cache_errors": [],
-  "students_total": 26652,
-  "score_errors": [
-    {
-      "Branch": "Scots English Từ Sơn",
-      "Class": "TS_CKENGLISH 2_16.05.2026_222",
-      "Error": "HTTP 520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
-    },
-    {
-      "Branch": "Scots English Từ Sơn",
-      "Class": "TS_CKENGLISH 2_23.05.2026_125",
-      "Error": "HTTP 520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
-    },
-    {
-      "Branch": "Scots English Từ Sơn",
-      "Class": "TS_CKENGLISH 2_25.07.2026_106",
-      "Error": "HTTP 522: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
-    }
-  ],
-  "checkpoint": true
+  "students_total": 27275,
+  "score_errors": [],
+  "checkpoint": true,
+  "progress": "50/371"
 }
