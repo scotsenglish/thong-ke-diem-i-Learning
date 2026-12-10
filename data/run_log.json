@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-10T16:38:25.750Z",
+  "run_at": "2026-12-10T16:46:11.261Z",
   "classes_total": 2528,
   "cache_errors": [],
-  "students_total": 25973,
+  "students_total": 26572,
   "score_errors": [
     {
       "Branch": "Scots English Từ Sơn",
@@ -21,5 +21,5 @@
     }
   ],
   "checkpoint": true,
-  "progress": "2100/2528"
+  "progress": "2150/2528"
 }
