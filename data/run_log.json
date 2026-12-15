@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-15T14:23:25.569Z",
+  "run_at": "2026-12-15T14:27:29.869Z",
   "classes_total": 2579,
   "cache_errors": [],
-  "students_total": 26365,
+  "students_total": 26668,
   "score_errors": [
     {
       "Branch": "Scots English Phúc Yên",
@@ -21,5 +21,5 @@
     }
   ],
   "checkpoint": true,
-  "progress": "2150/2579"
+  "progress": "2177/2579"
 }
