@@ -1,24 +1,9 @@
 {
-  "run_at": "2026-12-15T14:27:35.884Z",
+  "run_at": "2026-12-15T14:37:06.277Z",
   "classes_total": 2579,
   "cache_errors": [],
-  "students_total": 26668,
-  "score_errors": [
-    {
-      "Branch": "Scots English Phúc Yên",
-      "Class": "PY1_26_OFF_CKENG_CKENGLISH3_002",
-      "Error": "HTTP 520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
-    },
-    {
-      "Branch": "Scots English Phúc Yên",
-      "Class": "PY1_26_OFF_CKENG_CKENGLISH3_001",
-      "Error": "HTTP 520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
-    },
-    {
-      "Branch": "Scots English Phúc Yên",
-      "Class": "PY1_26_ON_CKENG_CKENGLISH2_001",
-      "Error": "HTTP 520: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
-    }
-  ],
-  "checkpoint": true
+  "students_total": 27268,
+  "score_errors": [],
+  "checkpoint": true,
+  "progress": "50/402"
 }
