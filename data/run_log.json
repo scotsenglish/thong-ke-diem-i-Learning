@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-18T14:05:47.809Z",
+  "run_at": "2026-12-18T14:13:26.358Z",
   "classes_total": 2606,
   "cache_errors": [],
-  "students_total": 11422,
+  "students_total": 12006,
   "score_errors": [
     {
       "Branch": "Scots English Dương Nội",
@@ -11,5 +11,5 @@
     }
   ],
   "checkpoint": true,
-  "progress": "950/2606"
+  "progress": "1000/2606"
 }
