@@ -1,9 +1,15 @@
 {
-  "run_at": "2026-12-18T13:02:18.790Z",
+  "run_at": "2026-12-18T13:11:51.870Z",
   "classes_total": 2606,
   "cache_errors": [],
-  "students_total": 6320,
-  "score_errors": [],
+  "students_total": 6883,
+  "score_errors": [
+    {
+      "Branch": "Scots English Dương Nội",
+      "Class": "DNI_26_OFF_CKENG_CKENGLISH3_005",
+      "Error": "HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    }
+  ],
   "checkpoint": true,
-  "progress": "550/2606"
+  "progress": "600/2606"
 }
