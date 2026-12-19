@@ -1,7 +1,5 @@
 {
-  "status": "in_progress",
-  "cycleStartedAt": "2026-12-19T16:30:21.655Z",
-  "totalClassesInCycle": 2614,
-  "remainingClasses": [],
-  "cacheErrors": []
+  "status": "done",
+  "cycleFinishedAt": "2026-12-19T18:30:32.443Z",
+  "totalClassesInCycle": 2614
 }
