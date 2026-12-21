@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-21T03:28:39.245Z",
+  "run_at": "2026-12-21T03:35:32.986Z",
   "classes_total": 2632,
   "cache_errors": [],
-  "students_total": 6861,
+  "students_total": 7439,
   "score_errors": [
     {
       "Branch": "Scots English Bắc Ninh",
@@ -11,5 +11,5 @@
     }
   ],
   "checkpoint": true,
-  "progress": "600/2632"
+  "progress": "650/2632"
 }
