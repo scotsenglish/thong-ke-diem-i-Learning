@@ -1,9 +1,15 @@
 {
-  "run_at": "2026-12-21T02:35:47.156Z",
+  "run_at": "2026-12-21T02:42:49.052Z",
   "classes_total": 2632,
   "cache_errors": [],
-  "students_total": 2219,
-  "score_errors": [],
+  "students_total": 2645,
+  "score_errors": [
+    {
+      "Branch": "Scots English Bắc Ninh",
+      "Class": "BN1_26_OFF_CKPHON_CKPHONICSKIDS_004",
+      "Error": "HTTP 504: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    }
+  ],
   "checkpoint": true,
-  "progress": "200/2632"
+  "progress": "250/2632"
 }
