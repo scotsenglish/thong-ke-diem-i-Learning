@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-22T02:03:41.064Z",
+  "run_at": "2026-12-22T02:03:46.896Z",
   "classes_total": 2638,
   "cache_errors": [],
   "students_total": 24900,
@@ -2390,6 +2390,5 @@
       "Error": "HTTP 503: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\">\r\n<HTML><HEAD><TITLE>Service Unavailable</TITLE>\r\n<META HTTP-"
     }
   ],
-  "checkpoint": true,
-  "progress": "2220/2638"
+  "checkpoint": true
 }
