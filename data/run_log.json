@@ -1,8 +1,8 @@
 {
-  "run_at": "2026-12-22T01:11:58.222Z",
+  "run_at": "2026-12-22T01:17:27.489Z",
   "classes_total": 2638,
   "cache_errors": [],
-  "students_total": 21324,
+  "students_total": 21814,
   "score_errors": [
     {
       "Branch": "Scots English Tây Hồ",
@@ -63,8 +63,258 @@
       "Branch": "Scots English Tây Hồ",
       "Class": "THO_26_OFF_CKPHONICSKIDS_271",
       "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKPHON_CKPHONICSKIDS_295",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_CKPhonicskids_Mon/Wed_B5_26.03.23",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKPHON_CKPHONICSKIDS_268",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKPHON_CKPHONICSKIDS_301",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKPHON_CKPHONICSKIDS_303",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKPHON_CKPHONICSKIDS_304",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_300",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_CKEnglish_1_Thu/Sun_B6_26.07.12",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_258",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKPHON_CKPHONICSKIDS_296",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_292",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_274",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_CKEnglish_1_Tue/Fri_B6_26.08.21",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_293",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_289",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_CKEnglish_1_Thu/Sun_B5_26.04.19",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_296",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_123",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_309",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_301",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_298",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_300",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_302",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_265",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_298",
+      "Error": "HTTP 503: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\"\"http://www.w3.org/TR/html4/strict.dtd\">\r\n<HTML><HEAD><TITLE>Service Unavailable</TITLE>\r\n<META HTTP-"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_CK_ENGLISH_2_Tue/Fri_B6_26.05.19",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_308",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_288",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH3_004",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_299",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH3_003",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_CK_ENGLISH_3_Tue/Fri_B6_26.11.27",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH3_006",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENGLISH3_273",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH3_290",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH3_010",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_303",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH3_002",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_302",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_CKEnglish 1_Mon/Wed_B5_26.09.28",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_307",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_308",
+      "Error": "HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH1_306",
+      "Error": "HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_303",
+      "Error": "HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_305",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_304",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_311",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_306",
+      "Error": "HTTP 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_313",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
+    },
+    {
+      "Branch": "Scots English Tây Hồ",
+      "Class": "THO_26_OFF_CKENG_CKENGLISH2_314",
+      "Error": "HTTP 500: <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\r\n<html xmlns=\"http://www.w3.org/1999/xht"
     }
   ],
   "checkpoint": true,
-  "progress": "1750/2638"
+  "progress": "1800/2638"
 }
