@@ -1,21 +1,8 @@
 {
   "status": "in_progress",
-  "cycleStartedAt": "2026-12-30T09:06:46.257Z",
+  "cycleStartedAt": "2026-12-30T09:06:51.693Z",
   "totalClassesInCycle": 2731,
   "remainingClasses": [
-    {
-      "Branch": "Scots English Trường Chinh",
-      "Class": "TCH_26_OFF_CKENG_CKENGLISH2_009",
-      "brch_id": 364,
-      "bsem_id": 55,
-      "cors_id": 1345,
-      "syl_id": 3132,
-      "cls_id": 3194,
-      "Program_LMS": "CK English",
-      "Syllabus_LMS": "CK English 2 (New)",
-      "Program_From_Plan": "CK English",
-      "Syllabus_From_Plan": "CK English 2 (New)"
-    },
     {
       "Branch": "Scots English Trường Chinh",
       "Class": "TCH_26_OFF_CKENG_CKENGLISH2_010",
