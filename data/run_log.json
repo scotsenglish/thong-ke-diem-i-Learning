@@ -1,9 +1,8 @@
 {
-  "run_at": "2026-12-30T10:30:22.419Z",
+  "run_at": "2026-12-30T10:30:29.003Z",
   "classes_total": 2731,
   "cache_errors": [],
   "students_total": 33301,
   "score_errors": [],
-  "checkpoint": true,
-  "progress": "630/630"
+  "checkpoint": false
 }
