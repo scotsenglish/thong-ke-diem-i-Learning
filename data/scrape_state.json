@@ -1,21 +1,8 @@
 {
   "status": "in_progress",
-  "cycleStartedAt": "2027-01-01T19:24:33.533Z",
+  "cycleStartedAt": "2027-01-01T19:24:47.641Z",
   "totalClassesInCycle": 2742,
   "remainingClasses": [
-    {
-      "Branch": "Scots English Từ Sơn",
-      "Class": "TS_CK ENGLISH 1_27.11.2026_130",
-      "brch_id": 383,
-      "bsem_id": 74,
-      "cors_id": 1345,
-      "syl_id": 3101,
-      "cls_id": 3046,
-      "Program_LMS": "CK English",
-      "Syllabus_LMS": "CK English 1 (New)",
-      "Program_From_Plan": "CK English",
-      "Syllabus_From_Plan": "CK English 1 (New)"
-    },
     {
       "Branch": "Scots English Từ Sơn",
       "Class": "TS_CK ENGLISH 1_29.11.2026_138",
